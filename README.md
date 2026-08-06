@@ -1,7 +1,7 @@
 PC Setup & Optimizer (C++ / Win32)
 Русский | English
 
-Русский
+Русский:
 Легковесная нативная утилита с графическим интерфейсом для автоматической установки популярного ПО на чистую систему и глубокой оптимизации Windows. Написана на C++ с использованием Win32 API без тяжелых сторонних фреймворков.
 
  Основные возможности
@@ -39,7 +39,7 @@ PC Setup & Optimizer (C++ / Win32)
 
 
 
-English
+English:
 A lightweight, native GUI utility designed to automate essential software deployment and optimize Windows right after a clean installation. Built purely with C++ and Win32 API without heavy external frameworks.
 
  Features
