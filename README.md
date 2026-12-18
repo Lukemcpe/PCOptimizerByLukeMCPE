@@ -2,7 +2,7 @@
 
 A lightweight, native GUI utility designed to automate essential software deployment and optimize Windows right after a clean installation. Built purely with C++ and Win32 API without heavy external frameworks.
 
-[![Download](https://img.shields.io/badge/Download-Release_v1.1-blue?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/00F888Glados/PCOptimizer/releases/download/Release_1.1/PCOptimizer.exe)
+[![Download](https://img.shields.io/badge/Download-Release_v1.1-blue?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Lukemcpe/PCOptimizerByLukeMCPE/releases/download/1.3/PCOptimizerByLukeMCPE.exe)
 
 ---
 
